@@ -23,6 +23,12 @@ npx skills add juftin/spec-kit -g
 Read the project's existing constitution and conventions first. Use
 `/speckit-constitution` to establish principles once per project if needed.
 
+When requirements or design tradeoffs are still open and the `grilling` skill is
+available, run `grilling` before `/speckit-specify` to walk the design tree in
+rounds until the user confirms shared understanding. Then feed those settled
+decisions directly into `/speckit-specify` (this often replaces or shortens
+`/speckit-clarify`).
+
 **Quickstart path** — use when requirements and technical constraints are clear:
 
 ```text
